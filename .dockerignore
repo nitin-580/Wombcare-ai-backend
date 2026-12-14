@@ -1,0 +1,11 @@
+.git/
+.gitignore
+__pycache__/
+*.py[cod]
+*.log
+.env
+.DS_Store
+README.md
+HOW.md
+# 76 MB source figure images are unused at runtime (image_vectors.npy + kb.sqlite are used)
+rag-only/images/

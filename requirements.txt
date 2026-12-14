@@ -1,0 +1,19 @@
+# Core
+openai>=1.40.0
+python-dotenv>=1.0.0
+
+# Pipeline 1 – ingestion
+opencv-python-headless>=4.9.0
+Pillow>=10.3.0
+numpy>=1.26.0
+
+# Pipeline 2 – RAG
+pypdf>=4.2.0           # PDF extraction (pure Python)
+faiss-cpu>=1.8.0       # primary local vector store (OpenAI embeddings)
+chromadb>=0.5.0        # optional legacy local vector store
+
+# Backend
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9   # required by FastAPI for file uploads
+openpyxl>=3.1.0           # Excel auto-logging for Model sheet for output.xlsx

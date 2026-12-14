@@ -1,0 +1,1644 @@
+{
+  "research_version": "WombCare research draft 1.1",
+  "guideline": {
+    "paper_id": "P932fdca0dac6f50c",
+    "doi": "10.1002/uog.26224",
+    "title": "Carvalho et al. ISUOG Practice Guidelines (updated): fetal cardiac screening",
+    "year": 2023,
+    "pdf": "ISUOG-2023.pdf",
+    "sha256": "932fdca0dac6f50c12d1a154af2f800c148d5cc1e37c87d919b0aac4648e70b9",
+    "url": "https://www.isuog.org/static/a529f402-06f9-42b6-ae9abdc736c43bf2/UOG-2023-Carvalho-ISUOG-Practice-Guidelines-updated-fetal-cardiac-screening.pdf",
+    "printed_page_offset": 787
+  },
+  "basis": {
+    "guide_only": "Check the local guideline itself. No matching statement in the active guideline export.",
+    "guide_supplements_record": "The saved record provides related evidence. The named source gives the specific detail.",
+    "saved_caption": "The saved figure caption contains the relevant text.",
+    "saved_record": "The saved evidence supports the observation. Read the named source for qualifications."
+  },
+  "references": {
+    "REF-S01": {
+      "question_code": "S01",
+      "view": "SITUS",
+      "role": "guideline_detail",
+      "question": "Can fetal left and right be established from fetal lie and transducer orientation? Specify the basis.",
+      "reference": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Eb115ea7c5648136b7b87",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        2,
+        4
+      ],
+      "locator": "Table 1 and screening technique"
+    },
+    "REF-S02": {
+      "question_code": "S02",
+      "view": "SITUS",
+      "role": "appendix_component",
+      "question": "On which side of the fetal abdomen is the stomach visualized?",
+      "reference": "The gastric bubble is normally left-sided. Distinguish abnormal gastric position from indeterminate laterality.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ea0d81434da4eb484ea36",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E0b870465ddac0b489c7b",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ed3877c406a857e3d9a10",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        15
+      ],
+      "locator": "Table 1 and Figure 3"
+    },
+    "REF-S03": {
+      "question_code": "S03",
+      "view": "SITUS",
+      "role": "guideline_detail",
+      "question": "Where is the descending aorta relative to the fetal spine?",
+      "reference": "In the transverse upper abdominal plane, the descending aorta normally lies left of the spine and the inferior vena cava to its right.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ed799e93f68a648b1e0e1",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E53b3cea2e86dc78ef0a7",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4
+      ],
+      "locator": "Table 1 and Figure 3"
+    },
+    "REF-S04": {
+      "question_code": "S04",
+      "view": "SITUS",
+      "role": "guideline_detail",
+      "question": "Where is the inferior vena cava relative to the fetal spine?",
+      "reference": "In the transverse upper abdominal plane, the descending aorta normally lies left of the spine and the inferior vena cava to its right.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ed799e93f68a648b1e0e1",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E7f28dab3e034c4e547a4",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4
+      ],
+      "locator": "Table 1 and Figure 3"
+    },
+    "REF-C01": {
+      "question_code": "C01",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Which hemithorax contains the greater proportion of the heart?",
+      "reference": "The heart normally lies predominantly in the left hemithorax. Assess cardiac position independently of apical orientation.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E4f6c1688ae3da32ab390",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ed3877c406a857e3d9a10",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        15
+      ],
+      "locator": "Table 1"
+    },
+    "REF-C02": {
+      "question_code": "C02",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "In which direction is the cardiac apex oriented?",
+      "reference": "The cardiac axis normally deviates approximately 45° to the fetal left relative to the anteroposterior thoracic axis (45° ± 20°). Quantify only in an oriented transverse plane with the spine and sternum identified.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E6ead50fe2e6cb72d1b0e",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ecce8069567b63e07ef68",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E3b0b55c0329d078ebb89",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        15
+      ],
+      "locator": "Table 1 and Figure 4"
+    },
+    "REF-C03": {
+      "question_code": "C03",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "If measurable, what is the cardiac axis in degrees relative to the spine-to-sternum line?",
+      "reference": "The cardiac axis normally deviates approximately 45° to the fetal left relative to the anteroposterior thoracic axis (45° ± 20°). Quantify only in an oriented transverse plane with the spine and sternum identified.",
+      "prerequisite": "Use an oriented transverse thoracic plane with visible spine and sternum and reliable image geometry. Document apex direction even if the axis cannot be measured.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E6ead50fe2e6cb72d1b0e",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E3b0b55c0329d078ebb89",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        15
+      ],
+      "locator": "Table 1 and Figure 4"
+    },
+    "REF-C04": {
+      "question_code": "C04",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Is the cardiothoracic area ratio at most one-third? Specify whether estimated or measured.",
+      "reference": "Cardiac area usually occupies no more than approximately one-third of the thoracic area. Compare cross-sectional areas in the same plane. Distinguish visual estimation from planimetry (area measurement by contour tracing).",
+      "prerequisite": "Assess the cardiac and thoracic contours in the same cross-section. Distinguish a visual estimate from a traced area ratio.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ed9c38f32d3028a7b7468",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        15
+      ],
+      "locator": "Table 1 and Figure 5"
+    },
+    "REF-C05": {
+      "question_code": "C05",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Is the fetal cardiac rhythm regular throughout the recording?",
+      "reference": "Rhythm is normally regular and fetal heart rate usually 120–160 beats per minute. Assess independently. Rhythm requires temporal evidence. Verify the time base for calculated rates or identify a machine-reported rate. A single value cannot establish persistence.",
+      "prerequisite": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ef8d05dc5f4683c0e6099",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        15
+      ],
+      "locator": "Table 1 and heart rhythm discussion"
+    },
+    "REF-C06": {
+      "question_code": "C06",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "What is the fetal heart rate in beats per minute? Specify the measurement method.",
+      "reference": "Rhythm is normally regular and fetal heart rate usually 120–160 beats per minute. Assess independently. Rhythm requires temporal evidence. Verify the time base for calculated rates or identify a machine-reported rate. A single value cannot establish persistence.",
+      "prerequisite": "Require reliable timing for calculation or a verified device reading for the same fetus. Specify provenance. An isolated rate cannot establish persistence.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ef8d05dc5f4683c0e6099",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        15
+      ],
+      "locator": "Heart rate and rhythm"
+    },
+    "REF-C07": {
+      "question_code": "C07",
+      "view": "4CV",
+      "role": "guideline_detail",
+      "question": "Is there a pericardial effusion, a thin fluid rim or no demonstrable pericardial fluid?",
+      "reference": "A pericardial fluid layer up to 2 mm at end-systole may be physiological in the second and third trimesters. A hypoechoic rim may mimic effusion. Quantification requires spatial calibration and verified cardiac phase.",
+      "prerequisite": "A pericardial fluid layer up to 2 mm at end-systole may be physiological in the second and third trimesters. Require cardiac phase and scale for measurement. A hypoechogenic rim can mimic effusion.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E2062658ccd1a083bbd01",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ef732eaf5a902ae0b6d24",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4
+      ],
+      "locator": "Table 1 and four-chamber view"
+    },
+    "REF-C08": {
+      "question_code": "C08",
+      "view": "4CV",
+      "role": "guideline_detail",
+      "question": "How many atria are demonstrable?",
+      "reference": "Identify both atria and assess relative size. Approximate symmetry is expected. Count only identifiable atria.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E70b5b5aad9d737a830df",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E6864827734ffefdd21a3",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5
+      ],
+      "locator": "Table 1"
+    },
+    "REF-C09": {
+      "question_code": "C09",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Are the right and left atria approximately equal in size?",
+      "reference": "Identify both atria and assess relative size. Approximate symmetry is expected. Count only identifiable atria.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E6864827734ffefdd21a3",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        15
+      ],
+      "locator": "Table 1"
+    },
+    "REF-C10": {
+      "question_code": "C10",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Is patency of the foramen ovale demonstrable?",
+      "reference": "The foramen ovale is normally patent with flap excursion in the left atrium. Flap visualization alone does not establish patency. Assess excursion on a dynamic recording.",
+      "prerequisite": "Flap visibility alone cannot establish patency of the foramen ovale.",
+      "source_basis": "saved_caption",
+      "records": [
+        {
+          "evidence_id": "Ea97f4cf7b863a71ab343",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        5,
+        15
+      ],
+      "locator": "Figure 5 caption"
+    },
+    "REF-C11": {
+      "question_code": "C11",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "In which atrium is the foramen ovale flap visualized?",
+      "reference": "The foramen ovale is normally patent with flap excursion in the left atrium. Flap visualization alone does not establish patency. Assess excursion on a dynamic recording.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E541fdeac50c68c00ce8a",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ea97f4cf7b863a71ab343",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        15
+      ],
+      "locator": "Table 1 and Figure 5"
+    },
+    "REF-C12": {
+      "question_code": "C12",
+      "view": "4CV",
+      "role": "guideline_detail",
+      "question": "Is excursion of the foramen ovale flap demonstrated within the left atrium?",
+      "reference": "The foramen ovale is normally patent with flap excursion in the left atrium. Flap visualization alone does not establish patency. Assess excursion on a dynamic recording.",
+      "prerequisite": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E541fdeac50c68c00ce8a",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        5
+      ],
+      "locator": "Four-chamber view"
+    },
+    "REF-C13": {
+      "question_code": "C13",
+      "view": "4CV",
+      "role": "guideline_detail",
+      "question": "Is the septum primum visible adjacent to the cardiac crux?",
+      "reference": "Assess the inferior atrial septal rim (septum primum) adjacent to the cardiac crux.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ec1bb5594396c47b5eeff",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5
+      ],
+      "locator": "Table 1 and septum primum"
+    },
+    "REF-C14": {
+      "question_code": "C14",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Is at least one pulmonary vein entering the left atrium demonstrable on grayscale ultrasound?",
+      "reference": "When technically feasible, demonstrate at least one pulmonary vein entering the left atrium on B-mode imaging. Correlate color Doppler with paired grayscale images. One demonstrated connection does not establish the remaining venous connections.",
+      "prerequisite": "Attempt when technically feasible. Correlate color Doppler with grayscale findings. Visualization of one pulmonary vein establishes only that connection.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ec73413974d2e688a2c52",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ebc32b112bb46b647e4dd",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Eb05988d6752b2d78b520",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        14,
+        15
+      ],
+      "locator": "Table 1 and Figure S2"
+    },
+    "REF-C15": {
+      "question_code": "C15",
+      "view": "4CV",
+      "role": "guideline_detail",
+      "question": "Does the cardiac crux appear intact?",
+      "reference": "Assess the integrity of the cardiac crux at the septal junction and atrioventricular valve insertions.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E09ad6364f4d90cb7e149",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ea97f4cf7b863a71ab343",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5
+      ],
+      "locator": "Table 1 and Figure 5"
+    },
+    "REF-C16": {
+      "question_code": "C16",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Are two distinct atrioventricular valves visualized?",
+      "reference": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E4bd26b4e55e7aa3988b8",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        15
+      ],
+      "locator": "Atrioventricular valves"
+    },
+    "REF-C17": {
+      "question_code": "C17",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Does the tricuspid valve open freely and independently of the mitral valve?",
+      "reference": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "prerequisite": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E4bd26b4e55e7aa3988b8",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E2c108f01af1326f19688",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        15
+      ],
+      "locator": "Atrioventricular valves"
+    },
+    "REF-C18": {
+      "question_code": "C18",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Does the tricuspid valve close freely?",
+      "reference": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "prerequisite": "Assess the complete closing phase. The saved records describe valvular motion or opening. Appendix 1 explicitly includes closure.",
+      "source_basis": "guide_supplements_record",
+      "records": [
+        {
+          "evidence_id": "E4bd26b4e55e7aa3988b8",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E2c108f01af1326f19688",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        15
+      ],
+      "locator": "Appendix 1 specifies closure"
+    },
+    "REF-C19": {
+      "question_code": "C19",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Does the mitral valve open freely and independently of the tricuspid valve?",
+      "reference": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "prerequisite": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E4bd26b4e55e7aa3988b8",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E2c108f01af1326f19688",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        15
+      ],
+      "locator": "Atrioventricular valves"
+    },
+    "REF-C20": {
+      "question_code": "C20",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Does the mitral valve close freely?",
+      "reference": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "prerequisite": "Assess the complete closing phase. The saved records describe valvular motion or opening. Appendix 1 explicitly includes closure.",
+      "source_basis": "guide_supplements_record",
+      "records": [
+        {
+          "evidence_id": "E4bd26b4e55e7aa3988b8",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E2c108f01af1326f19688",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        15
+      ],
+      "locator": "Appendix 1 specifies closure"
+    },
+    "REF-C21": {
+      "question_code": "C21",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Which atrioventricular valve has the more apical septal leaflet insertion?",
+      "reference": "The septal tricuspid leaflet normally inserts more apically on the interventricular septum than the mitral leaflet. Assess relative insertion levels.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ec7f27c998df9a39ad773",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ea46e28828dd55fa53d88",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        6,
+        15
+      ],
+      "locator": "Table 1 and valve attachment"
+    },
+    "REF-C22": {
+      "question_code": "C22",
+      "view": "4CV",
+      "role": "guideline_detail",
+      "question": "How many ventricles are demonstrable?",
+      "reference": "Identify both ventricles and compare dimensions at the documented gestational age. Their sizes are normally similar at midgestation. Ventricular disproportion at midgestation warrants further evaluation.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E70b5b5aad9d737a830df",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4
+      ],
+      "locator": "Table 1"
+    },
+    "REF-C23": {
+      "question_code": "C23",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Are the right and left ventricles comparable in size for the documented gestational age?",
+      "reference": "Identify both ventricles and compare dimensions at the documented gestational age. Their sizes are normally similar at midgestation. Ventricular disproportion at midgestation warrants further evaluation.",
+      "prerequisite": "Use documented gestational age. Distinguish midgestational ventricular asymmetry from mild third-trimester disproportion.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E0985b99b94c22a454bb4",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E55c4c47df3590ab0b3d3",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        6,
+        15
+      ],
+      "locator": "Table 1 and ventricular size"
+    },
+    "REF-C24": {
+      "question_code": "C24",
+      "view": "4CV",
+      "role": "guideline_detail",
+      "question": "Is ventricular wall thickening evident? Specify the affected ventricle, if any.",
+      "reference": "Compare ventricular myocardial thickness bilaterally. The walls are normally similar in thickness without hypertrophy. The screening table specifies no numeric threshold.",
+      "prerequisite": "Both ventricular walls must be adequately visualized. Figure 5 compares thickness. Table 1 and page 6 address hypertrophy. No numerical threshold is specified.",
+      "source_basis": "guide_supplements_record",
+      "records": [
+        {
+          "evidence_id": "Ea97f4cf7b863a71ab343",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        6
+      ],
+      "locator": "Table 1 and ventricular walls, Figure 5 for relative thickness"
+    },
+    "REF-C25": {
+      "question_code": "C25",
+      "view": "4CV",
+      "role": "guideline_detail",
+      "question": "Are the right and left ventricular walls of comparable thickness?",
+      "reference": "Compare ventricular myocardial thickness bilaterally. The walls are normally similar in thickness without hypertrophy. The screening table specifies no numeric threshold.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_caption",
+      "records": [
+        {
+          "evidence_id": "Ea97f4cf7b863a71ab343",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        5
+      ],
+      "locator": "Figure 5"
+    },
+    "REF-C26": {
+      "question_code": "C26",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Is the moderator band visualized near the right ventricular apex?",
+      "reference": "The moderator band near the right ventricular apex supports morphologic right ventricular identification. Nonvisualization alone does not establish absence.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ef75a4b9a17f9d97c025e",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ea97f4cf7b863a71ab343",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        5,
+        6,
+        15
+      ],
+      "locator": "Table 1 and Figure 5"
+    },
+    "REF-C27": {
+      "question_code": "C27",
+      "view": "4CV",
+      "role": "supporting_landmark",
+      "question": "Is the left ventricular apical contour smooth, and does this ventricle form the cardiac apex?",
+      "reference": "A smooth left ventricular apical contour and contribution to the cardiac apex support morphologic left ventricular identification.",
+      "prerequisite": "Supporting anatomical landmark. Nonvisualization alone does not establish pathology or constitute failure of an Appendix 1 criterion.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Eb8adf98834b32374f89d",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6
+      ],
+      "locator": "Ventricular landmarks"
+    },
+    "REF-C28": {
+      "question_code": "C28",
+      "view": "4CV",
+      "role": "appendix_component",
+      "question": "Does the interventricular septum appear continuous from the apex to the cardiac crux?",
+      "reference": "Assess interventricular septal continuity from apex to crux. Beam alignment parallel to the septum may produce acoustic dropout mimicking a defect. Correlate with an alternative insonation angle when available. Small defects may escape detection.",
+      "prerequisite": "Assess alternative insonation angles when available. Acoustic dropout can mimic septal discontinuity. Small defects may be occult.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E7e7f49915b8a1fa0e888",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E5971af46b63859520344",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E32f56e5d668de25b82bb",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E26f293aca861a962902c",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        4,
+        6,
+        15
+      ],
+      "locator": "Table 1 and ventricular septum"
+    },
+    "REF-L01": {
+      "question_code": "L01",
+      "view": "LVOT",
+      "role": "guideline_detail",
+      "question": "Which artery appears to arise from the morphological left ventricle? Cite the supporting anatomy.",
+      "reference": "Trace the arterial origin from the morphologic left ventricle. Continuity of the anterior arterial wall with the interventricular septum and absence of proximal bifurcation support aortic identity. Expected position alone is insufficient.",
+      "prerequisite": "Establish ventricular morphology and trace the ventriculoarterial connection. Do not infer artery identity from laterality. The left ventricular outflow tract view alone cannot confirm aortic identity.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Edccdfdb9c7cffb676643",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ef187ab119e9c47a8ab24",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec473060ca5dbffa82c30",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        7
+      ],
+      "locator": "Left ventricular outflow and Figure 6"
+    },
+    "REF-L02": {
+      "question_code": "L02",
+      "view": "LVOT",
+      "role": "appendix_component",
+      "question": "Is the anterior wall of this artery continuous with the interventricular septum?",
+      "reference": "Trace the arterial origin from the morphologic left ventricle. Continuity of the anterior arterial wall with the interventricular septum and absence of proximal bifurcation support aortic identity. Expected position alone is insufficient.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E0c22638862ce8d9769d4",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ed6076317924353b2ff0b",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec473060ca5dbffa82c30",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        7,
+        15
+      ],
+      "locator": "Figure 6 and outlet septum"
+    },
+    "REF-L03": {
+      "question_code": "L03",
+      "view": "LVOT",
+      "role": "appendix_component",
+      "question": "Does the artery bifurcate proximally?",
+      "reference": "Trace the arterial origin from the morphologic left ventricle. Continuity of the anterior arterial wall with the interventricular septum and absence of proximal bifurcation support aortic identity. Expected position alone is insufficient.",
+      "prerequisite": "Visualize sufficient arterial length to assess bifurcation. Branch nonvisualization on an isolated frame is inconclusive.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ea1a0341e321480cded9f",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        15
+      ],
+      "locator": "Outflow connections"
+    },
+    "REF-L04": {
+      "question_code": "L04",
+      "view": "LVOT",
+      "role": "appendix_component",
+      "question": "Is aortic valve leaflet thickening evident?",
+      "reference": "Aortic valve cusps are normally thin and mobile. Assess opening and closure separately throughout the cardiac cycle.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E347fc947f1b8d5b447ea",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec473060ca5dbffa82c30",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        15
+      ],
+      "locator": "Figure 6"
+    },
+    "REF-L05": {
+      "question_code": "L05",
+      "view": "LVOT",
+      "role": "appendix_component",
+      "question": "Does the aortic valve open freely?",
+      "reference": "Aortic valve cusps are normally thin and mobile. Assess opening and closure separately throughout the cardiac cycle.",
+      "prerequisite": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E347fc947f1b8d5b447ea",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E2c108f01af1326f19688",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec473060ca5dbffa82c30",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        15
+      ],
+      "locator": "Figure 6"
+    },
+    "REF-L06": {
+      "question_code": "L06",
+      "view": "LVOT",
+      "role": "appendix_component",
+      "question": "Does the aortic valve close freely?",
+      "reference": "Aortic valve cusps are normally thin and mobile. Assess opening and closure separately throughout the cardiac cycle.",
+      "prerequisite": "Assess the complete closing phase. The saved records describe valvular motion or opening. Appendix 1 explicitly includes closure.",
+      "source_basis": "guide_supplements_record",
+      "records": [
+        {
+          "evidence_id": "E347fc947f1b8d5b447ea",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E2c108f01af1326f19688",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        15
+      ],
+      "locator": "Appendix 1 specifies closure"
+    },
+    "REF-R01": {
+      "question_code": "R01",
+      "view": "RVOT",
+      "role": "appendix_component",
+      "question": "Which artery appears to arise from the morphological right ventricle? Cite the supporting anatomy.",
+      "reference": "The main pulmonary artery normally arises from the morphologic right ventricle, courses anterior to the ascending aorta and bifurcates into the right and left pulmonary arteries after a short segment. Limited coverage may obscure the bifurcation.",
+      "prerequisite": "Establish ventricular morphology and trace the ventriculoarterial connection. Do not infer artery identity from laterality. The left ventricular outflow tract view alone cannot confirm aortic identity.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E64540111b47206998d53",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E84e20c2e378511886e48",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E7b8b8b10138ce7e9a7d0",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        7,
+        8,
+        15
+      ],
+      "locator": "Right ventricular outflow and Figure 7"
+    },
+    "REF-R02": {
+      "question_code": "R02",
+      "view": "RVOT",
+      "role": "appendix_component",
+      "question": "Does this artery course anterior to the ascending aorta?",
+      "reference": "The main pulmonary artery normally arises from the morphologic right ventricle, courses anterior to the ascending aorta and bifurcates into the right and left pulmonary arteries after a short segment. Limited coverage may obscure the bifurcation.",
+      "prerequisite": "Assess the spatial relationship in the right ventricular outflow tract view. Page 7 and Appendix 1 specify this relationship. Figure 7 illustrates it.",
+      "source_basis": "guide_supplements_record",
+      "records": [
+        {
+          "evidence_id": "E7b8b8b10138ce7e9a7d0",
+          "field": "original_excerpt"
+        },
+        {
+          "evidence_id": "E5100b47b7aa7680528a0",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        8,
+        15
+      ],
+      "locator": "Right ventricular outflow and Figure 7"
+    },
+    "REF-R03": {
+      "question_code": "R03",
+      "view": "RVOT",
+      "role": "appendix_component",
+      "question": "Does it bifurcate into the right and left pulmonary arteries after a short proximal course?",
+      "reference": "The main pulmonary artery normally arises from the morphologic right ventricle, courses anterior to the ascending aorta and bifurcates into the right and left pulmonary arteries after a short segment. Limited coverage may obscure the bifurcation.",
+      "prerequisite": "Visualize sufficient arterial length to assess bifurcation. Branch nonvisualization on an isolated frame is inconclusive.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E0add1950481688d36a37",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec8d2fc7278e208a2ae5b",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E7b8b8b10138ce7e9a7d0",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        8,
+        15
+      ],
+      "locator": "Figures 7 and 8"
+    },
+    "REF-R04": {
+      "question_code": "R04",
+      "view": "RVOT",
+      "role": "appendix_component",
+      "question": "Do the great arteries cross near their origins on linked outflow-tract views?",
+      "reference": "The great arteries normally cross near their origins. Assess both proximal courses on a continuous sweep or linked views. An isolated arterial segment cannot establish crossover.",
+      "prerequisite": "Use linked views of both great arteries, preferably from the same sweep. An isolated artery cannot demonstrate crossover.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ec20269016e00f3cdf6fa",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E2c108f01af1326f19688",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ea0a0102a1fac76a95585",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        7,
+        15
+      ],
+      "locator": "Crossover and scanning technique"
+    },
+    "REF-R05": {
+      "question_code": "R05",
+      "view": "RVOT",
+      "role": "guideline_detail",
+      "question": "How does the caliber of the main pulmonary artery compare with that of the ascending aorta?",
+      "reference": "The main pulmonary artery and ascending aorta normally have comparable calibers. The pulmonary artery may be slightly larger. Marked disproportion warrants further evaluation.",
+      "prerequisite": "Use linked views of both great arteries, preferably from the same sweep. An isolated artery cannot demonstrate crossover.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ee068dff504ca4a720b31",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E0106358be64f9b0f0585",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        6,
+        7
+      ],
+      "locator": "Great artery size"
+    },
+    "REF-R06": {
+      "question_code": "R06",
+      "view": "RVOT",
+      "role": "appendix_component",
+      "question": "Is pulmonary valve leaflet thickening evident?",
+      "reference": "Pulmonary valve cusps are normally thin and mobile. Assess opening and closure separately throughout the cardiac cycle.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ed316d73b7f15e8c2efa0",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E7b8b8b10138ce7e9a7d0",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        8,
+        15
+      ],
+      "locator": "Figure 7"
+    },
+    "REF-R07": {
+      "question_code": "R07",
+      "view": "RVOT",
+      "role": "appendix_component",
+      "question": "Does the pulmonary valve open freely?",
+      "reference": "Pulmonary valve cusps are normally thin and mobile. Assess opening and closure separately throughout the cardiac cycle.",
+      "prerequisite": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ed316d73b7f15e8c2efa0",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E2c108f01af1326f19688",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E7b8b8b10138ce7e9a7d0",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        8,
+        15
+      ],
+      "locator": "Figure 7"
+    },
+    "REF-R08": {
+      "question_code": "R08",
+      "view": "RVOT",
+      "role": "appendix_component",
+      "question": "Does the pulmonary valve close freely?",
+      "reference": "Pulmonary valve cusps are normally thin and mobile. Assess opening and closure separately throughout the cardiac cycle.",
+      "prerequisite": "Assess the complete closing phase. The saved records describe valvular motion or opening. Appendix 1 explicitly includes closure.",
+      "source_basis": "guide_supplements_record",
+      "records": [
+        {
+          "evidence_id": "Ed316d73b7f15e8c2efa0",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E2c108f01af1326f19688",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        15
+      ],
+      "locator": "Appendix 1 specifies closure"
+    },
+    "REF-V01": {
+      "question_code": "V01",
+      "view": "3VV",
+      "role": "guideline_detail",
+      "question": "How many mediastinal vessels are visualized at this level?",
+      "reference": "Assess vessel number and identity. The expected fetal left-to-right sequence is main pulmonary artery, ascending aorta and right superior vena cava. Document additional or unidentified vessels.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E7083cd7d98c38a863fa3",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7
+      ],
+      "locator": "Three-vessel view"
+    },
+    "REF-V02": {
+      "question_code": "V02",
+      "view": "3VV",
+      "role": "guideline_detail",
+      "question": "Which vessels are identifiable? Document any additional or unidentified vessels.",
+      "reference": "Assess vessel number and identity. The expected fetal left-to-right sequence is main pulmonary artery, ascending aorta and right superior vena cava. Document additional or unidentified vessels.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E7083cd7d98c38a863fa3",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E38abad8d0c32f26a0f90",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E341077705d3986abd45a",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        8
+      ],
+      "locator": "Three-vessel view and Figure 7"
+    },
+    "REF-V03": {
+      "question_code": "V03",
+      "view": "3VV",
+      "role": "guideline_detail",
+      "question": "What is the vessel sequence from fetal left to right?",
+      "reference": "Assess vessel number and identity. The expected fetal left-to-right sequence is main pulmonary artery, ascending aorta and right superior vena cava. Document additional or unidentified vessels.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E38abad8d0c32f26a0f90",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E341077705d3986abd45a",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7
+      ],
+      "locator": "Three-vessel arrangement"
+    },
+    "REF-V04": {
+      "question_code": "V04",
+      "view": "3VV",
+      "role": "guideline_detail",
+      "question": "What is the anteroposterior alignment of the vessels?",
+      "reference": "The main pulmonary artery is normally the most anterior and largest vessel. The superior vena cava is the most posterior and smallest. The ascending aorta is intermediate in position and caliber.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E5100b47b7aa7680528a0",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E7b8b8b10138ce7e9a7d0",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        8
+      ],
+      "locator": "Three-vessel alignment and Figure 7"
+    },
+    "REF-V05": {
+      "question_code": "V05",
+      "view": "3VV",
+      "role": "guideline_detail",
+      "question": "How do the vessel diameters compare from fetal left to right?",
+      "reference": "The main pulmonary artery is normally the most anterior and largest vessel. The superior vena cava is the most posterior and smallest. The ascending aorta is intermediate in position and caliber.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Eecbb4f16a5183eecd404",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E7b8b8b10138ce7e9a7d0",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        8
+      ],
+      "locator": "Three-vessel sizes and Figure 7"
+    },
+    "REF-T01": {
+      "question_code": "T01",
+      "view": "3VT",
+      "role": "appendix_component",
+      "question": "Is the trachea identifiable in this plane?",
+      "reference": "Identify the trachea and trace each arch. Demonstrate the transverse aortic arch and continuity of the main pulmonary artery with the ductus arteriosus.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ee6580080f14d6ab0d5dd",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9,
+        15
+      ],
+      "locator": "Figure 9 and three-vessel-and-trachea view"
+    },
+    "REF-T02": {
+      "question_code": "T02",
+      "view": "3VT",
+      "role": "appendix_component",
+      "question": "Can the transverse aortic arch be traced across the upper mediastinum?",
+      "reference": "Identify the trachea and trace each arch. Demonstrate the transverse aortic arch and continuity of the main pulmonary artery with the ductus arteriosus.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ee6580080f14d6ab0d5dd",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9,
+        15
+      ],
+      "locator": "Figure 9"
+    },
+    "REF-T03": {
+      "question_code": "T03",
+      "view": "3VT",
+      "role": "appendix_component",
+      "question": "Is continuity of the main pulmonary artery with the ductal arch demonstrable?",
+      "reference": "Identify the trachea and trace each arch. Demonstrate the transverse aortic arch and continuity of the main pulmonary artery with the ductus arteriosus.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_caption",
+      "records": [
+        {
+          "evidence_id": "E86c94b8089a4a42ecdad",
+          "field": "original_excerpt"
+        },
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        8,
+        9,
+        15
+      ],
+      "locator": "Figures 8 and 9"
+    },
+    "REF-T04": {
+      "question_code": "T04",
+      "view": "3VT",
+      "role": "appendix_component",
+      "question": "On which side of the trachea does the aortic arch course?",
+      "reference": "The aortic and ductal arches normally course to the fetal left of the trachea and converge in a V configuration at the descending aorta. Document each arch’s relationship to the trachea separately.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ee6580080f14d6ab0d5dd",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E00ec180d2198bfae65e3",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9,
+        15
+      ],
+      "locator": "Figure 9"
+    },
+    "REF-T05": {
+      "question_code": "T05",
+      "view": "3VT",
+      "role": "appendix_component",
+      "question": "On which side of the trachea does the ductal arch course?",
+      "reference": "The aortic and ductal arches normally course to the fetal left of the trachea and converge in a V configuration at the descending aorta. Document each arch’s relationship to the trachea separately.",
+      "prerequisite": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ee6580080f14d6ab0d5dd",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E00ec180d2198bfae65e3",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9,
+        15
+      ],
+      "locator": "Figure 9"
+    },
+    "REF-T06": {
+      "question_code": "T06",
+      "view": "3VT",
+      "role": "appendix_component",
+      "question": "Do the arches converge in a V configuration at the descending aorta?",
+      "reference": "The aortic and ductal arches normally course to the fetal left of the trachea and converge in a V configuration at the descending aorta. Document each arch’s relationship to the trachea separately.",
+      "prerequisite": "Require adequate visualization of the structure under assessment. Document uncertainty.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "Ee6580080f14d6ab0d5dd",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E00ec180d2198bfae65e3",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9,
+        15
+      ],
+      "locator": "Figure 9"
+    },
+    "REF-T07": {
+      "question_code": "T07",
+      "view": "3VT",
+      "role": "appendix_component",
+      "question": "Are the aortic and ductal arches of similar caliber in this plane?",
+      "reference": "Compare aortic and ductal arch calibers in the three-vessel-and-trachea plane. Their diameters are normally similar. The main pulmonary artery and ascending aorta comparison in a more caudal plane is distinct. See Appendix 1.",
+      "prerequisite": "Compare both arches in the three-vessel-and-trachea plane. Main pulmonary artery and ascending aortic calibers cannot substitute for arch calibers. See Appendix 1.",
+      "source_basis": "guide_only",
+      "records": [],
+      "guideline_pdf_pages": [
+        15
+      ],
+      "locator": "Appendix 1, final row"
+    },
+    "REF-T08": {
+      "question_code": "T08",
+      "view": "3VT",
+      "role": "guideline_detail",
+      "question": "What is the position of the transverse aortic arch relative to the ductal arch?",
+      "reference": "The transverse aortic arch usually lies immediately to the fetal right of the ductal arch. Assess this interarch relationship separately from arch sidedness relative to the trachea.",
+      "prerequisite": "Page 9 describes the transverse aortic arch immediately to the right of the ductal arch. The figure caption illustrates the view without specifying this relationship.",
+      "source_basis": "guide_supplements_record",
+      "records": [
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9
+      ],
+      "locator": "Position of transverse aortic arch relative to ductal arch"
+    },
+    "REF-T09": {
+      "question_code": "T09",
+      "view": "3VT",
+      "role": "supporting_landmark",
+      "question": "Where is the superior vena cava located in this plane?",
+      "reference": "Identify the right superior vena cava. Assess the thymus anterior to the great vessels as a supporting landmark. Limited visualization alone does not establish pathology.",
+      "prerequisite": "Supporting anatomical landmark. Nonvisualization alone does not establish pathology or constitute failure of an Appendix 1 criterion.",
+      "source_basis": "saved_caption",
+      "records": [
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9
+      ],
+      "locator": "Figure 9 and adjacent text"
+    },
+    "REF-T10": {
+      "question_code": "T10",
+      "view": "3VT",
+      "role": "supporting_landmark",
+      "question": "Is thymic tissue identifiable anterior to the great vessels?",
+      "reference": "Identify the right superior vena cava. Assess the thymus anterior to the great vessels as a supporting landmark. Limited visualization alone does not establish pathology.",
+      "prerequisite": "Supporting anatomical landmark. Nonvisualization alone does not establish pathology or constitute failure of an Appendix 1 criterion.",
+      "source_basis": "saved_caption",
+      "records": [
+        {
+          "evidence_id": "E394b48f56c45fc827e2d",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E86c94b8089a4a42ecdad",
+          "field": "original_excerpt"
+        },
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        8,
+        9
+      ],
+      "locator": "Figures 8 and 9"
+    },
+    "REF-D01": {
+      "question_code": "D01",
+      "view": "4CV",
+      "role": "optional_color",
+      "question": "Four-chamber view. Are two distinct diastolic atrioventricular inflow streams demonstrated?",
+      "reference": "Assess for separate diastolic inflow through each atrioventricular valve and for systolic regurgitation. Verify cardiac phase and Doppler flow direction before reporting regurgitation.",
+      "prerequisite": "Require an interpretable color scale, transducer orientation and cardiac phase. Absence of color Doppler alone does not render routine screening incomplete.",
+      "source_basis": "saved_caption",
+      "records": [
+        {
+          "evidence_id": "Ea97f4cf7b863a71ab343",
+          "field": "original_excerpt"
+        },
+        {
+          "evidence_id": "E3dac33e5e3a562b73e58",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        5,
+        9
+      ],
+      "locator": "Figure 5 and color flow"
+    },
+    "REF-D02": {
+      "question_code": "D02",
+      "view": "4CV",
+      "role": "optional_color",
+      "question": "Four-chamber view. Is systolic tricuspid regurgitation demonstrated?",
+      "reference": "Assess for separate diastolic inflow through each atrioventricular valve and for systolic regurgitation. Verify cardiac phase and Doppler flow direction before reporting regurgitation.",
+      "prerequisite": "Assess color Doppler cine with confirmed cardiac phase and valve identity. The database describes antegrade flow. Page 9 discusses atrioventricular regurgitation.",
+      "source_basis": "guide_supplements_record",
+      "records": [
+        {
+          "evidence_id": "E3dac33e5e3a562b73e58",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9
+      ],
+      "locator": "Color flow, atrioventricular valve regurgitation"
+    },
+    "REF-D03": {
+      "question_code": "D03",
+      "view": "4CV",
+      "role": "optional_color",
+      "question": "Four-chamber view. Is systolic mitral regurgitation demonstrated?",
+      "reference": "Assess for separate diastolic inflow through each atrioventricular valve and for systolic regurgitation. Verify cardiac phase and Doppler flow direction before reporting regurgitation.",
+      "prerequisite": "Assess color Doppler cine with confirmed cardiac phase and valve identity. The database describes antegrade flow. Page 9 discusses atrioventricular regurgitation.",
+      "source_basis": "guide_supplements_record",
+      "records": [
+        {
+          "evidence_id": "E3dac33e5e3a562b73e58",
+          "field": "paraphrase_en"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9
+      ],
+      "locator": "Color flow, atrioventricular valve regurgitation"
+    },
+    "REF-D04": {
+      "question_code": "D04",
+      "view": "LVOT",
+      "role": "optional_color",
+      "question": "Left ventricular outflow tract. What is the direction of systolic flow across the aortic valve?",
+      "reference": "Systolic flow normally proceeds antegrade from each ventricle through its semilunar valve into the corresponding great artery. Assess each outflow tract independently.",
+      "prerequisite": "Require an interpretable color scale, transducer orientation and cardiac phase. Absence of color Doppler alone does not render routine screening incomplete.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E3dac33e5e3a562b73e58",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec473060ca5dbffa82c30",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        7,
+        9
+      ],
+      "locator": "Figure 6 and color flow"
+    },
+    "REF-D05": {
+      "question_code": "D05",
+      "view": "RVOT",
+      "role": "optional_color",
+      "question": "Right ventricular outflow tract. What is the direction of systolic flow across the pulmonary valve?",
+      "reference": "Systolic flow normally proceeds antegrade from each ventricle through its semilunar valve into the corresponding great artery. Assess each outflow tract independently.",
+      "prerequisite": "Require an interpretable color scale, transducer orientation and cardiac phase. Absence of color Doppler alone does not render routine screening incomplete.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E3dac33e5e3a562b73e58",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "E7b8b8b10138ce7e9a7d0",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        8,
+        9
+      ],
+      "locator": "Figure 7 and color flow"
+    },
+    "REF-D06": {
+      "question_code": "D06",
+      "view": "3VT",
+      "role": "optional_color",
+      "question": "Three-vessel-and-trachea view. What is the direction of systolic flow in the aortic arch?",
+      "reference": "Systolic flow is normally antegrade in both arches toward the descending aorta. Document flow direction separately for the aortic and ductal arches.",
+      "prerequisite": "Require an interpretable color scale, transducer orientation and cardiac phase. Absence of color Doppler alone does not render routine screening incomplete.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E3dac33e5e3a562b73e58",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9
+      ],
+      "locator": "Figure 9 and color flow"
+    },
+    "REF-D07": {
+      "question_code": "D07",
+      "view": "3VT",
+      "role": "optional_color",
+      "question": "Three-vessel-and-trachea view. What is the direction of systolic flow in the ductal arch?",
+      "reference": "Systolic flow is normally antegrade in both arches toward the descending aorta. Document flow direction separately for the aortic and ductal arches.",
+      "prerequisite": "Require an interpretable color scale, transducer orientation and cardiac phase. Absence of color Doppler alone does not render routine screening incomplete.",
+      "source_basis": "saved_record",
+      "records": [
+        {
+          "evidence_id": "E3dac33e5e3a562b73e58",
+          "field": "paraphrase_en"
+        },
+        {
+          "evidence_id": "Ec28579712f84a6dcf6a9",
+          "field": "original_excerpt"
+        }
+      ],
+      "guideline_pdf_pages": [
+        9
+      ],
+      "locator": "Figure 9 and color flow"
+    }
+  }
+}

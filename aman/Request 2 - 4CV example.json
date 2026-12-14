@@ -1,0 +1,263 @@
+{
+  "description": "Fictional image 001 at 21 weeks. These are request inputs only. Attach the actual still at runtime. An approved alert rule set must be supplied separately.",
+  "view_code": "4CV",
+  "media_references": [
+    "001"
+  ],
+  "questions": [
+    {
+      "code": "C01",
+      "question": "Which hemithorax contains the greater proportion of the heart?",
+      "source_key": "REF-C01"
+    },
+    {
+      "code": "C02",
+      "question": "In which direction is the cardiac apex oriented?",
+      "source_key": "REF-C02"
+    },
+    {
+      "code": "C03",
+      "question": "If measurable, what is the cardiac axis in degrees relative to the spine-to-sternum line?",
+      "source_key": "REF-C03"
+    },
+    {
+      "code": "C04",
+      "question": "Is the cardiothoracic area ratio at most one-third? Specify whether estimated or measured.",
+      "source_key": "REF-C04"
+    },
+    {
+      "code": "C05",
+      "question": "Is the fetal cardiac rhythm regular throughout the recording?",
+      "source_key": "REF-C05"
+    },
+    {
+      "code": "C06",
+      "question": "What is the fetal heart rate in beats per minute? Specify the measurement method.",
+      "source_key": "REF-C06"
+    },
+    {
+      "code": "C07",
+      "question": "Is there a pericardial effusion, a thin fluid rim or no demonstrable pericardial fluid?",
+      "source_key": "REF-C07"
+    },
+    {
+      "code": "C08",
+      "question": "How many atria are demonstrable?",
+      "source_key": "REF-C08"
+    },
+    {
+      "code": "C09",
+      "question": "Are the right and left atria approximately equal in size?",
+      "source_key": "REF-C09"
+    },
+    {
+      "code": "C10",
+      "question": "Is patency of the foramen ovale demonstrable?",
+      "source_key": "REF-C10"
+    },
+    {
+      "code": "C11",
+      "question": "In which atrium is the foramen ovale flap visualized?",
+      "source_key": "REF-C11"
+    },
+    {
+      "code": "C12",
+      "question": "Is excursion of the foramen ovale flap demonstrated within the left atrium?",
+      "source_key": "REF-C12"
+    },
+    {
+      "code": "C13",
+      "question": "Is the septum primum visible adjacent to the cardiac crux?",
+      "source_key": "REF-C13"
+    },
+    {
+      "code": "C14",
+      "question": "Is at least one pulmonary vein entering the left atrium demonstrable on grayscale ultrasound?",
+      "source_key": "REF-C14"
+    },
+    {
+      "code": "C15",
+      "question": "Does the cardiac crux appear intact?",
+      "source_key": "REF-C15"
+    },
+    {
+      "code": "C16",
+      "question": "Are two distinct atrioventricular valves visualized?",
+      "source_key": "REF-C16"
+    },
+    {
+      "code": "C17",
+      "question": "Does the tricuspid valve open freely and independently of the mitral valve?",
+      "source_key": "REF-C17"
+    },
+    {
+      "code": "C18",
+      "question": "Does the tricuspid valve close freely?",
+      "source_key": "REF-C18"
+    },
+    {
+      "code": "C19",
+      "question": "Does the mitral valve open freely and independently of the tricuspid valve?",
+      "source_key": "REF-C19"
+    },
+    {
+      "code": "C20",
+      "question": "Does the mitral valve close freely?",
+      "source_key": "REF-C20"
+    },
+    {
+      "code": "C21",
+      "question": "Which atrioventricular valve has the more apical septal leaflet insertion?",
+      "source_key": "REF-C21"
+    },
+    {
+      "code": "C22",
+      "question": "How many ventricles are demonstrable?",
+      "source_key": "REF-C22"
+    },
+    {
+      "code": "C23",
+      "question": "Are the right and left ventricles comparable in size for the documented gestational age?",
+      "source_key": "REF-C23"
+    },
+    {
+      "code": "C24",
+      "question": "Is ventricular wall thickening evident? Specify the affected ventricle, if any.",
+      "source_key": "REF-C24"
+    },
+    {
+      "code": "C25",
+      "question": "Are the right and left ventricular walls of comparable thickness?",
+      "source_key": "REF-C25"
+    },
+    {
+      "code": "C26",
+      "question": "Is the moderator band visualized near the right ventricular apex?",
+      "source_key": "REF-C26"
+    },
+    {
+      "code": "C27",
+      "question": "Is the left ventricular apical contour smooth, and does this ventricle form the cardiac apex?",
+      "source_key": "REF-C27"
+    },
+    {
+      "code": "C28",
+      "question": "Does the interventricular septum appear continuous from the apex to the cardiac crux?",
+      "source_key": "REF-C28"
+    }
+  ],
+  "guidance": {
+    "REF-C01": {
+      "criterion": "The heart normally lies predominantly in the left hemithorax. Assess cardiac position independently of apical orientation.",
+      "when_to_answer": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient."
+    },
+    "REF-C02": {
+      "criterion": "The cardiac axis normally deviates approximately 45° to the fetal left relative to the anteroposterior thoracic axis (45° ± 20°). Quantify only in an oriented transverse plane with the spine and sternum identified.",
+      "when_to_answer": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient."
+    },
+    "REF-C03": {
+      "criterion": "The cardiac axis normally deviates approximately 45° to the fetal left relative to the anteroposterior thoracic axis (45° ± 20°). Quantify only in an oriented transverse plane with the spine and sternum identified.",
+      "when_to_answer": "Use an oriented transverse thoracic plane with visible spine and sternum and reliable image geometry. Document apex direction even if the axis cannot be measured."
+    },
+    "REF-C04": {
+      "criterion": "Cardiac area usually occupies no more than approximately one-third of the thoracic area. Compare cross-sectional areas in the same plane. Distinguish visual estimation from planimetry (area measurement by contour tracing).",
+      "when_to_answer": "Assess the cardiac and thoracic contours in the same cross-section. Distinguish a visual estimate from a traced area ratio."
+    },
+    "REF-C05": {
+      "criterion": "Rhythm is normally regular and fetal heart rate usually 120–160 beats per minute. Assess independently. Rhythm requires temporal evidence. Verify the time base for calculated rates or identify a machine-reported rate. A single value cannot establish persistence.",
+      "when_to_answer": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion."
+    },
+    "REF-C06": {
+      "criterion": "Rhythm is normally regular and fetal heart rate usually 120–160 beats per minute. Assess independently. Rhythm requires temporal evidence. Verify the time base for calculated rates or identify a machine-reported rate. A single value cannot establish persistence.",
+      "when_to_answer": "Require reliable timing for calculation or a verified device reading for the same fetus. Specify provenance. An isolated rate cannot establish persistence."
+    },
+    "REF-C07": {
+      "criterion": "A pericardial fluid layer up to 2 mm at end-systole may be physiological in the second and third trimesters. A hypoechoic rim may mimic effusion. Quantification requires spatial calibration and verified cardiac phase.",
+      "when_to_answer": "A pericardial fluid layer up to 2 mm at end-systole may be physiological in the second and third trimesters. Require cardiac phase and scale for measurement. A hypoechogenic rim can mimic effusion."
+    },
+    "REF-C08": {
+      "criterion": "Identify both atria and assess relative size. Approximate symmetry is expected. Count only identifiable atria.",
+      "when_to_answer": "Require adequate visualization of the structure under assessment. Document uncertainty."
+    },
+    "REF-C09": {
+      "criterion": "Identify both atria and assess relative size. Approximate symmetry is expected. Count only identifiable atria.",
+      "when_to_answer": "Require adequate visualization of the structure under assessment. Document uncertainty."
+    },
+    "REF-C10": {
+      "criterion": "The foramen ovale is normally patent with flap excursion in the left atrium. Flap visualization alone does not establish patency. Assess excursion on a dynamic recording.",
+      "when_to_answer": "Flap visibility alone cannot establish patency of the foramen ovale."
+    },
+    "REF-C11": {
+      "criterion": "The foramen ovale is normally patent with flap excursion in the left atrium. Flap visualization alone does not establish patency. Assess excursion on a dynamic recording.",
+      "when_to_answer": "Establish fetal laterality from fetal lie and transducer orientation. Screen orientation alone is insufficient."
+    },
+    "REF-C12": {
+      "criterion": "The foramen ovale is normally patent with flap excursion in the left atrium. Flap visualization alone does not establish patency. Assess excursion on a dynamic recording.",
+      "when_to_answer": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion."
+    },
+    "REF-C13": {
+      "criterion": "Assess the inferior atrial septal rim (septum primum) adjacent to the cardiac crux.",
+      "when_to_answer": "Require adequate visualization of the structure under assessment. Document uncertainty."
+    },
+    "REF-C14": {
+      "criterion": "When technically feasible, demonstrate at least one pulmonary vein entering the left atrium on B-mode imaging. Correlate color Doppler with paired grayscale images. One demonstrated connection does not establish the remaining venous connections.",
+      "when_to_answer": "Attempt when technically feasible. Correlate color Doppler with grayscale findings. Visualization of one pulmonary vein establishes only that connection."
+    },
+    "REF-C15": {
+      "criterion": "Assess the integrity of the cardiac crux at the septal junction and atrioventricular valve insertions.",
+      "when_to_answer": "Require adequate visualization of the structure under assessment. Document uncertainty."
+    },
+    "REF-C16": {
+      "criterion": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "when_to_answer": "Require adequate visualization of the structure under assessment. Document uncertainty."
+    },
+    "REF-C17": {
+      "criterion": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "when_to_answer": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion."
+    },
+    "REF-C18": {
+      "criterion": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "when_to_answer": "Assess the complete closing phase. The saved records describe valvular motion or opening. Appendix 1 explicitly includes closure."
+    },
+    "REF-C19": {
+      "criterion": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "when_to_answer": "Use a cine sequence or appropriate time-resolved recording. A single anatomical frame cannot demonstrate motion."
+    },
+    "REF-C20": {
+      "criterion": "Identify two distinct atrioventricular valves with independent, unrestricted opening and free closure. Assess opening and closure separately for each valve over a complete cardiac cycle.",
+      "when_to_answer": "Assess the complete closing phase. The saved records describe valvular motion or opening. Appendix 1 explicitly includes closure."
+    },
+    "REF-C21": {
+      "criterion": "The septal tricuspid leaflet normally inserts more apically on the interventricular septum than the mitral leaflet. Assess relative insertion levels.",
+      "when_to_answer": "Require adequate visualization of the structure under assessment. Document uncertainty."
+    },
+    "REF-C22": {
+      "criterion": "Identify both ventricles and compare dimensions at the documented gestational age. Their sizes are normally similar at midgestation. Ventricular disproportion at midgestation warrants further evaluation.",
+      "when_to_answer": "Require adequate visualization of the structure under assessment. Document uncertainty."
+    },
+    "REF-C23": {
+      "criterion": "Identify both ventricles and compare dimensions at the documented gestational age. Their sizes are normally similar at midgestation. Ventricular disproportion at midgestation warrants further evaluation.",
+      "when_to_answer": "Use documented gestational age. Distinguish midgestational ventricular asymmetry from mild third-trimester disproportion."
+    },
+    "REF-C24": {
+      "criterion": "Compare ventricular myocardial thickness bilaterally. The walls are normally similar in thickness without hypertrophy. The screening table specifies no numeric threshold.",
+      "when_to_answer": "Both ventricular walls must be adequately visualized. Figure 5 compares thickness. Table 1 and page 6 address hypertrophy. No numerical threshold is specified."
+    },
+    "REF-C25": {
+      "criterion": "Compare ventricular myocardial thickness bilaterally. The walls are normally similar in thickness without hypertrophy. The screening table specifies no numeric threshold.",
+      "when_to_answer": "Require adequate visualization of the structure under assessment. Document uncertainty."
+    },
+    "REF-C26": {
+      "criterion": "The moderator band near the right ventricular apex supports morphologic right ventricular identification. Nonvisualization alone does not establish absence.",
+      "when_to_answer": "Require adequate visualization of the structure under assessment. Document uncertainty."
+    },
+    "REF-C27": {
+      "criterion": "A smooth left ventricular apical contour and contribution to the cardiac apex support morphologic left ventricular identification.",
+      "when_to_answer": "Supporting anatomical landmark. Nonvisualization alone does not establish pathology or constitute failure of an Appendix 1 criterion."
+    },
+    "REF-C28": {
+      "criterion": "Assess interventricular septal continuity from apex to crux. Beam alignment parallel to the septum may produce acoustic dropout mimicking a defect. Correlate with an alternative insonation angle when available. Small defects may escape detection.",
+      "when_to_answer": "Assess alternative insonation angles when available. Acoustic dropout can mimic septal discontinuity. Small defects may be occult."
+    }
+  }
+}

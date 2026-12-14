@@ -1,0 +1,110 @@
+1  Abdominal situs (SITUS)
+Determine fetal laterality before assessing visceral arrangement in the transverse upper abdominal plane.
+S01  Can fetal left and right be established from fetal lie and transducer orientation? Specify the basis.
+S02  On which side of the fetal abdomen is the stomach visualized?
+S03  Where is the descending aorta relative to the fetal spine?
+S04  Where is the inferior vena cava relative to the fetal spine?
+
+2  Four-chamber view (4CV)
+Assess cardiac position, chamber morphology, septal continuity and atrioventricular valve anatomy and motion.
+Cardiac position, axis, size and rhythm
+C01  Which hemithorax contains the greater proportion of the heart?
+C02  In which direction is the cardiac apex oriented?
+C03  If measurable, what is the cardiac axis in degrees relative to the spine-to-sternum line?
+C04  Is the cardiothoracic area ratio at most one-third? Specify whether estimated or measured.
+C05  Is the fetal cardiac rhythm regular throughout the recording?
+C06  What is the fetal heart rate in beats per minute? Specify the measurement method.
+C07  Is there a pericardial effusion, a thin fluid rim or no demonstrable pericardial fluid?
+Atria and pulmonary venous connections
+C08  How many atria are demonstrable?
+C09  Are the right and left atria approximately equal in size?
+C10  Is patency of the foramen ovale demonstrable?
+C11  In which atrium is the foramen ovale flap visualized?
+C12  Is excursion of the foramen ovale flap demonstrated within the left atrium?
+C13  Is the septum primum visible adjacent to the cardiac crux?
+C14  Is at least one pulmonary vein entering the left atrium demonstrable on grayscale ultrasound?
+Atrioventricular junction and valves
+C15  Does the cardiac crux appear intact?
+C16  Are two distinct atrioventricular valves visualized?
+C17  Does the tricuspid valve open freely and independently of the mitral valve?
+C18  Does the tricuspid valve close freely?
+C19  Does the mitral valve open freely and independently of the tricuspid valve?
+C20  Does the mitral valve close freely?
+C21  Which atrioventricular valve has the more apical septal leaflet insertion?
+Ventricles and interventricular septum
+C22  How many ventricles are demonstrable?
+C23  Are the right and left ventricles comparable in size for the documented gestational age?
+C24  Is ventricular wall thickening evident? Specify the affected ventricle, if any.
+C25  Are the right and left ventricular walls of comparable thickness?
+C26  Is the moderator band visualized near the right ventricular apex?
+C27  Is the left ventricular apical contour smooth, and does this ventricle form the cardiac apex?
+C28  Does the interventricular septum appear continuous from the apex to the cardiac crux?
+
+3  Left ventricular outflow tract (LVOT)
+Identify the morphological left ventricle and trace its arterial connection before assigning vessel identity.
+L01  Which artery appears to arise from the morphological left ventricle? Cite the supporting anatomy.
+L02  Is the anterior wall of this artery continuous with the interventricular septum?
+L03  Does the artery bifurcate proximally?
+L04  Is aortic valve leaflet thickening evident?
+L05  Does the aortic valve open freely?
+L06  Does the aortic valve close freely?
+
+4  Right ventricular outflow tract (RVOT)
+Assess arterial origin, branching, crossover and relative caliber using linked outflow-tract views.
+R01  Which artery appears to arise from the morphological right ventricle? Cite the supporting anatomy.
+R02  Does this artery course anterior to the ascending aorta?
+R03  Does it bifurcate into the right and left pulmonary arteries after a short proximal course?
+R04  Do the great arteries cross near their origins on linked outflow-tract views?
+R05  How does the caliber of the main pulmonary artery compare with that of the ascending aorta?
+R06  Is pulmonary valve leaflet thickening evident?
+R07  Does the pulmonary valve open freely?
+R08  Does the pulmonary valve close freely?
+
+5  Three-vessel view (3VV)
+Assess vessel number, identity, spatial relationships and relative caliber in the upper mediastinum.
+V01  How many mediastinal vessels are visualized at this level?
+V02  Which vessels are identifiable? Document any additional or unidentified vessels.
+V03  What is the vessel sequence from fetal left to right?
+V04  What is the anteroposterior alignment of the vessels?
+V05  How do the vessel diameters compare from fetal left to right?
+
+6  Three-vessel-and-trachea view (3VT)
+Assess the transverse aortic arch and ductal arch in relation to the trachea and descending aorta.
+T01  Is the trachea identifiable in this plane?
+T02  Can the transverse aortic arch be traced across the upper mediastinum?
+T03  Is continuity of the main pulmonary artery with the ductal arch demonstrable?
+T04  On which side of the trachea does the aortic arch course?
+T05  On which side of the trachea does the ductal arch course?
+T06  Do the arches converge in a V configuration at the descending aorta?
+T07  Are the aortic and ductal arches of similar caliber in this plane?
+T08  What is the position of the transverse aortic arch relative to the ductal arch?
+T09  Where is the superior vena cava located in this plane?
+T10  Is thymic tissue identifiable anterior to the great vessels?
+
+Only with suitable color Doppler
+Assess flow direction only when the color scale, transducer orientation and cardiac phase are interpretable.
+D01  Four-chamber view. Are two distinct diastolic atrioventricular inflow streams demonstrated?
+D02  Four-chamber view. Is systolic tricuspid regurgitation demonstrated?
+D03  Four-chamber view. Is systolic mitral regurgitation demonstrated?
+D04  Left ventricular outflow tract. What is the direction of systolic flow across the aortic valve?
+D05  Right ventricular outflow tract. What is the direction of systolic flow across the pulmonary valve?
+D06  Three-vessel-and-trachea view. What is the direction of systolic flow in the aortic arch?
+D07  Three-vessel-and-trachea view. What is the direction of systolic flow in the ductal arch?
+
+How to answer
+Assess one fetus per routine second-trimester cardiac screening examination. Establish fetal laterality before assigning sides. Document any limitation of orientation.
+Enter the question code in the feature field. Record each finding, supporting frame or cine timestamp and technical limitation. Preserve discordant observations separately.
+Use NO_FLAG only for adequate visualization without a concerning finding. RED_FLAG requires a visible concern meeting an approved study criterion, even when other views are incomplete. Do not assign a diagnosis.
+Use UNASSESSED for unavailable or unsupported acquisition data. Use INDETERMINATE for inconclusive findings. Specify the limiting factor. Nonvisualization does not establish anatomical absence.
+Assess motion and rhythm from cine or an appropriate time-resolved recording. Require reliable timing to calculate heart rate. Identify device-derived values. An isolated reading cannot establish persistence.
+C27, T09 and T10 are supporting landmarks. Nonvisualization alone does not establish pathology. Correlate pulmonary venous color Doppler with grayscale imaging. Inadequate Doppler signal does not establish absent flow.
+Trace ventriculoarterial connections using linked planes. Reassess suspected septal discontinuity at another insonation angle when possible to exclude acoustic dropout. Avoid unsupported measurements.
+
+What to compare after describing the scan
+These are reference findings, not automatic alert criteria. The stomach and most of the heart usually lie on the fetal left. The descending aorta and inferior vena cava lie left and right of the spine, respectively.
+The cardiac axis is typically 45° ± 20° leftward from the anteroposterior thoracic axis. Cardiac area generally does not exceed one-third of thoracic area. The usual fetal heart rate is 120–160 beats per minute.
+At midgestation, the atria are normally similar in size, as are the ventricles. A thin pericardial fluid rim may be physiological. The tricuspid septal leaflet normally inserts more apically than the mitral leaflet.
+The foramen ovale flap normally moves within the left atrium. Flap visibility alone cannot establish patency. The atrioventricular valves should open independently and close freely. Assess valve motion over a cardiac cycle.
+The aorta normally arises from the left ventricle without proximal bifurcation. The main pulmonary artery arises from the right ventricle, crosses anteriorly and bifurcates. Its caliber may slightly exceed that of the ascending aorta.
+In the three-vessel view, the usual fetal left-to-right sequence is pulmonary artery, ascending aorta and superior vena cava, in decreasing caliber. The pulmonary artery is most anterior and the superior vena cava most posterior.
+The arches normally form a V to the left of the trachea and have similar calibers. The aortic arch lies immediately to the right of the ductal arch. Interpret color Doppler in relation to transducer orientation, color scale and cardiac phase.

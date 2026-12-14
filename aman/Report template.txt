@@ -1,0 +1,15 @@
+General evaluation:
+[Gestational age, examination modality and adequacy]
+Fetal heart rate: [Verified rate in beats per minute or reason not measurable. Omit this entire line without cardiac video.]
+
+Heart -
+Cardiac situs: [Atrial arrangement if established. Document cardiac position, apex orientation and axis separately.]
+Organ Situs: [Abdominal visceral arrangement and supporting landmarks. Use situs solitus only if supported.]
+4 chamber view: [Chamber morphology and proportions, septa, valves, pulmonary venous connections, cardiac area, pericardium and rhythm as assessable.]
+LVOT: [Left ventricular outflow tract, arterial origin, septoaortic continuity and aortic valve.]
+RVOT: [Right ventricular outflow tract, arterial origin, branching, pulmonary valve, relative caliber and crossover.]
+3VV: [Three-vessel view. Vessel number, identity, alignment, order and caliber.]
+3VTV: [Three-vessel-and-trachea view. Arch sidedness, convergence and caliber.]
+
+Impression -
+[Flagged findings first, then limitations and incomplete assessments. Interpret only documented findings.]
