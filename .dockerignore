@@ -7,5 +7,7 @@ __pycache__/
 .DS_Store
 README.md
 HOW.md
+CHANGE.md
+tests/
 # 76 MB source figure images are unused at runtime (image_vectors.npy + kb.sqlite are used)
 rag-only/images/

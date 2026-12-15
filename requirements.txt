@@ -17,3 +17,4 @@ fastapi>=0.111.0
 uvicorn[standard]>=0.29.0
 python-multipart>=0.0.9   # required by FastAPI for file uploads
 openpyxl>=3.1.0           # Excel auto-logging for Model sheet for output.xlsx
+playwright>=1.40.0        # Headless Chromium PDF report export

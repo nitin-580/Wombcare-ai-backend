@@ -15,9 +15,9 @@ import uuid
 from typing import Optional
 
 from dotenv import load_dotenv
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import Body, FastAPI, File, Form, HTTPException, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse, StreamingResponse
+from fastapi.responses import JSONResponse, Response, StreamingResponse
 
 from excel_logger import append_analysis_row
 from pipeline1_ingestion import IMAGE_EXTS, VIDEO_EXTS, ingest_image, ingest_video
@@ -250,6 +250,58 @@ def reset_server_state(session_id: str = Form("")):
     gc.collect()
     print(f"[Reset] Cleared {cleared_count} server session(s).", flush=True)
     return {"status": "cleared", "cleared_sessions": cleared_count}
+
+
+def _pdf_report_enabled() -> bool:
+    return os.getenv("ENABLE_PDF_REPORT", "").strip().lower() in {"1", "true", "yes", "on"}
+
+
+@app.get("/pdf-report/status")
+def pdf_report_status():
+    """Report whether local feature-flagged PDF export is enabled."""
+    return {"enabled": _pdf_report_enabled()}
+
+
+@app.post("/export/pdf")
+def export_pdf_report(payload: dict = Body(...)):
+    """
+    Decoupled, feature-flagged PDF report export.
+    Consumes existing `/analyze` JSON (or `{session_id, analysis}`) without
+    modifying inference, prompts, or `/analyze` payloads.
+    """
+    if not _pdf_report_enabled():
+        raise HTTPException(404, "PDF report export is disabled.")
+
+    from pdf_report import generate_fetal_heart_pdf
+
+    analysis_data = payload.get("analysis") if isinstance(payload.get("analysis"), dict) else payload
+    session_id = str(payload.get("session_id") or "").strip()
+    if (not analysis_data or (set(analysis_data.keys()) <= {"session_id"})) and session_id:
+        session = _sessions.get(session_id)
+        if not session:
+            raise HTTPException(404, "Session not found.")
+        analysis_data = {
+            "session_id": session_id,
+            "answer": session["history"][-1]["content"] if session.get("history") else "",
+            "assessments": session.get("assessments", []),
+            "red_flags": session.get("red_flags", []),
+            "view_map": session.get("view_map", {}),
+            "has_cardiac_video": bool((session.get("view_map") or {}).get("has_cardiac_video", False)),
+            "triage_status": "RED_FLAG" if session.get("red_flags") else "INDETERMINATE",
+        }
+
+    if not isinstance(analysis_data, dict) or not analysis_data:
+        raise HTTPException(400, "Missing analysis JSON payload for PDF export.")
+
+    pdf_bytes = generate_fetal_heart_pdf(analysis_data)
+    short_id = (session_id or str(analysis_data.get("session_id") or "report"))[:8]
+    return Response(
+        content=pdf_bytes,
+        media_type="application/pdf",
+        headers={
+            "Content-Disposition": f'attachment; filename="wombcare_fetal_heart_{short_id}.pdf"'
+        },
+    )
 
 
 # ── Mount Frontend Static Web Directory ────────────────────────────────────
